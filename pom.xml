@@ -9,7 +9,7 @@
 
     <groupId>in.javahome</groupId>
     <artifactId>myweb</artifactId>
-    <version>8.8.6</version>
+    <version>8.8.7</version>
     <packaging>war</packaging>
 
     <name>Java Home myweb</name>
@@ -60,7 +60,7 @@
 </repository>
         <snapshotRepository>
             <id>nexusRepo</id>
-            <url>http://54.252.200.139:8081/repository/nexusrepo/</url>
+            <url>http://3.26.199.192:8081/repository/Mohan/</url>
         </snapshotRepository>
     </distributionManagement>
 
